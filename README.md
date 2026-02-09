@@ -142,6 +142,8 @@ Interactive app includes:
 ```bash
 pip install streamlit plotly joblib pandas
 streamlit run app.py
+```
+---
 
 
 📌 How to Use

@@ -20,6 +20,7 @@ Goal of this project:
 
 ## 🚀 Live Demo
 
+Streamlit live link:[https://e-commerce-web-funnel-dwqefvcfdhfgolzeooktap.streamlit.app/](https://e-commerce-web-funnel-dwqefvcfdhfgolzeooktap.streamlit.app/)
 
 
 ---
